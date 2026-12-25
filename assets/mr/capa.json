@@ -1,0 +1,97 @@
+{
+ "titulo": {
+  "es": "La guerra que aún no ha ocurrido",
+  "en": "The War That Has Not Yet Happened"
+ },
+ "sinopsis": {
+  "es": "Dos ejércitos todavía no existen. Sus refugiados ya están aquí.",
+  "en": "Two armies do not exist yet. Their refugees are here already."
+ },
+ "primera": "noon",
+ "musica": [
+  {
+   "nombre": "Lord of the Land",
+   "autor": "Kevin MacLeod (incompetech.com)",
+   "licencia": "CC-BY 4.0",
+   "origen": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Lord%20of%20the%20Land.mp3",
+   "archivo": "lord-of-the-land.ogg"
+  },
+  {
+   "nombre": "Corruption",
+   "autor": "Kevin MacLeod (incompetech.com)",
+   "licencia": "CC-BY 4.0",
+   "origen": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Corruption.mp3",
+   "archivo": "corruption.ogg"
+  },
+  {
+   "nombre": "Echoes of Time",
+   "autor": "Kevin MacLeod (incompetech.com)",
+   "licencia": "CC-BY 4.0",
+   "origen": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Echoes%20of%20Time.mp3",
+   "archivo": "echoes-of-time.ogg"
+  },
+  {
+   "nombre": "The Pyre",
+   "autor": "Kevin MacLeod (incompetech.com)",
+   "licencia": "CC-BY 4.0",
+   "origen": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/The%20Pyre.mp3",
+   "archivo": "the-pyre.ogg"
+  },
+  {
+   "nombre": "Temple of the Manes",
+   "autor": "Kevin MacLeod (incompetech.com)",
+   "licencia": "CC-BY 4.0",
+   "origen": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Temple%20of%20the%20Manes.mp3",
+   "archivo": "temple-of-the-manes.ogg"
+  },
+  {
+   "nombre": "Achaidh Cheide",
+   "autor": "Kevin MacLeod (incompetech.com)",
+   "licencia": "CC-BY 4.0",
+   "origen": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Achaidh%20Cheide.mp3",
+   "archivo": "achaidh-cheide.ogg"
+  },
+  {
+   "nombre": "gong 02",
+   "autor": "rubberduck (OpenGameArt)",
+   "licencia": "CC0 1.0",
+   "origen": "https://opengameart.org/content/100-cc0-sfx",
+   "archivo": "gong-02.ogg"
+  },
+  {
+   "nombre": "sfx100v2 wood 03",
+   "autor": "rubberduck (OpenGameArt)",
+   "licencia": "CC0 1.0",
+   "origen": "https://opengameart.org/content/100-cc0-sfx-2",
+   "archivo": "sfx100v2-wood-03.ogg"
+  },
+  {
+   "nombre": "spell",
+   "autor": "artisticdude (OpenGameArt)",
+   "licencia": "CC0 1.0",
+   "origen": "https://opengameart.org/content/rpg-sound-pack",
+   "archivo": "spell.ogg"
+  },
+  {
+   "nombre": "bell 02",
+   "autor": "rubberduck (OpenGameArt)",
+   "licencia": "CC0 1.0",
+   "origen": "https://opengameart.org/content/100-cc0-sfx",
+   "archivo": "bell-02.ogg"
+  },
+  {
+   "nombre": "The Escalation",
+   "autor": "Kevin MacLeod (incompetech.com)",
+   "licencia": "CC-BY 4.0",
+   "origen": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/The%20Escalation.mp3",
+   "archivo": "the-escalation.ogg"
+  },
+  {
+   "nombre": "Five Armies",
+   "autor": "Kevin MacLeod (incompetech.com)",
+   "licencia": "CC-BY 4.0",
+   "origen": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Five%20Armies.mp3",
+   "archivo": "five-armies.ogg"
+  }
+ ]
+}
